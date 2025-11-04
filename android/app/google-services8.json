@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "393364113755",
+    "project_id": "accommodation-app-fb2ee",
+    "storage_bucket": "accommodation-app-fb2ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393364113755:android:b47b801dd73744924eb27e",
+        "android_client_info": {
+          "package_name": "com.example.accommodation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRZR1OsYk7-kMxN89h0DbDzid5tGt6kGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
